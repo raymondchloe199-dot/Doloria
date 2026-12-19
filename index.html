@@ -399,7 +399,7 @@ pref.addEventListener('change',()=>{if(entering&&!allowed())location.href=destin
 stage.querySelectorAll('.door-enter').forEach(link=>link.addEventListener('click',event=>{
  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||!allowed())return;
  event.preventDefault();if(entering)return;
- entering=true;destination=link.href;const from=current,walk=(1-from)*1000,start=performance.now();
+ entering=true;destination=link.href.split('#')[0]+'#par-la-porte';const from=current,walk=(1-from)*1000,start=performance.now();
  hint.textContent='La porte s’ouvre… Bienvenue chez DOLO’KIDS.';
  function step(now){
   const elapsed=now-start,p=walk?from+(1-from)*clamp(elapsed/walk):1;
