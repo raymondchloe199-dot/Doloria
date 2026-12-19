@@ -595,22 +595,22 @@
         },
         {
           "name": "t025",
-          "label": "Les Petits",
+          "label": "DOLO",
           "type": "text"
         },
         {
           "name": "t026",
-          "label": "Courageux.",
+          "label": "KIDS",
           "type": "text"
         },
         {
           "name": "t027",
-          "label": "Entre. Tu as ta place.",
+          "label": "Mille différences, mille aventures.",
           "type": "text"
         },
         {
           "name": "t031",
-          "label": "Ouvre la porte des Petits Courageux ",
+          "label": "Ouvre la porte de DOLO’KIDS ",
           "type": "text"
         },
         {
@@ -822,7 +822,7 @@
     },
     {
       "name": "petits-courageux",
-      "label": "Textes · Les Petits Courageux",
+      "label": "Textes · DOLO’KIDS",
       "type": "file",
       "path": "cms-petits-courageux.json",
       "format": "json",
@@ -839,12 +839,17 @@
         },
         {
           "name": "titre",
-          "label": "Entre. Tu as ta place.",
+          "label": "Nom · DOLO",
+          "type": "text"
+        },
+        {
+          "name": "finTitre",
+          "label": "Nom · KIDS",
           "type": "text"
         },
         {
           "name": "soustitre",
-          "label": "Ici, tu peux simplement être un enfant.",
+          "label": "Mille différences, mille aventures",
           "type": "text"
         },
         {
@@ -864,7 +869,7 @@
         },
         {
           "name": "bienvenue4",
-          "label": "Avec Les Petits Courageux, nous souhaitons développer des activités et des aventures ",
+          "label": "Avec DOLO’KIDS, nous souhaitons développer des activités et des aventures ",
           "type": "text"
         },
         {
@@ -889,7 +894,7 @@
         },
         {
           "name": "aventureIntro",
-          "label": "Chez Les Petits Courageux, nous souhaitons imaginer différentes façons de se retrouve",
+          "label": "Chez DOLO’KIDS, nous souhaitons imaginer différentes façons de se retrouve",
           "type": "text"
         },
         {
@@ -964,7 +969,7 @@
         },
         {
           "name": "futurTexte",
-          "label": "Les projets des Petits Courageux prennent forme. Aucune inscription n’est ouverte pou",
+          "label": "Les projets de DOLO’KIDS prennent forme. Aucune inscription n’est ouverte pou",
           "type": "text"
         },
         {
@@ -984,7 +989,7 @@
         },
         {
           "name": "parentsTexte3",
-          "label": "Chez Les Petits Courageux, nous souhaitons prendre le temps de comprendre votre réali",
+          "label": "Chez DOLO’KIDS, nous souhaitons prendre le temps de comprendre votre réali",
           "type": "text"
         },
         {
@@ -1337,7 +1342,7 @@
         },
         {
           "name": "t015",
-          "label": "Les Petits Courageux",
+          "label": "DOLO’KIDS",
           "type": "text"
         },
         {
